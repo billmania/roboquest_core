@@ -47,7 +47,7 @@ from rq_msgs.srv import RunUserScript
 
 from std_srvs.srv import Empty
 
-VERSION = '26rc3'
+VERSION = '26'
 
 PERSIST_DIR = (
     '/usr/src/ros2ws'
